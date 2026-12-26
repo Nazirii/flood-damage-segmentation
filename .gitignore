@@ -1,0 +1,9 @@
+# competition data and model weights
+data/
+runs/
+*.pth
+*.zip
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+.env
