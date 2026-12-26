@@ -58,7 +58,7 @@ The weighted ensemble did not improve on DeepLabV3+ alone, because PSPNet was mu
 
 Per class, DeepLabV3+ (ResNet-101):
 
-| Grass | Road | Building | Tree | Pool | Building flooded | Water | Vehicle | Road flooded | Background |
+| Grass | Road, dry | Building, dry | Tree | Pool | Building flooded | Water | Vehicle | Road flooded | Background |
 |---|---|---|---|---|---|---|---|---|---|
 | 0.80 | 0.78 | 0.75 | 0.74 | 0.64 | 0.57 | 0.55 | 0.54 | 0.46 | 0.35 |
 
@@ -68,7 +68,7 @@ Per class, DeepLabV3+ (ResNet-101):
 |---|---|
 | [01_eda_and_copy_paste](notebooks/01_eda_and_copy_paste.ipynb) | Class balance and copy-paste augmentation for rare objects (preliminary round) |
 | [02_deeplabv3plus_resnet101](notebooks/02_deeplabv3plus_resnet101.ipynb) | Training, evaluation and submission |
-| [03_deeplabv3plus_mit_b3](notebooks/03_deeplabv3plus_mit_b3.ipynb) | Stronger augmentation and a transformer encoder |
+| [03_deeplabv3plus_mit_b3](notebooks/03_deeplabv3plus_mit_b3.ipynb) | The same pipeline with a transformer encoder |
 | [04_pspnet_resnet101](notebooks/04_pspnet_resnet101.ipynb) | Second model, split stratified by rare classes |
 | [05_ensemble](notebooks/05_ensemble.ipynb) | Three ways to combine the models |
 
