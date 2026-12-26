@@ -3,7 +3,9 @@
 Labels every pixel of an aerial photo taken after a flood with one of 10 classes, so flooded buildings and roads can be told apart from dry ones.
 
 **Competition:** Dolanan Data, NEXUS 2026
+
 **Result:** Finalist
+
 **Team:** Adib, Radistha and Andi, Universitas Gadjah Mada. We did the work together.
 
 ![An aerial photo of a flooded neighbourhood next to the same photo with every class marked](docs/images/banner.jpg)
