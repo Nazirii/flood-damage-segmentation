@@ -6,7 +6,9 @@ Labels every pixel of an aerial photo taken after a flood with one of 10 classes
 **Result:** Finalist
 **Team:** Adib, Radistha and Andi, Universitas Gadjah Mada. We did the work together.
 
-![Illustration: an aerial photo of a flooded area next to its predicted class map](docs/images/banner.png)
+![An aerial photo of a flooded neighbourhood next to the same photo with every class marked](docs/images/banner.jpg)
+
+<sub>One validation photo and its annotation. Photo and labels: [FloodNet](https://github.com/BinaLab/FloodNet-Supervised_v1.0), [CDLA-Permissive 1.0](https://cdla.io/permissive-1-0/).</sub>
 
 ## Problem
 
